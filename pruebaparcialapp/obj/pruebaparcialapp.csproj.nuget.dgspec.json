@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\DAVID\\OneDrive\\Escritorio\\pruebaparcial\\pruebaparcialapp\\pruebaparcialapp.csproj": {}
+    "C:\\Users\\DAVID\\OneDrive\\Escritorio\\PRUEBAPARCIAL\\pruebaparcialapp\\pruebaparcialapp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\DAVID\\OneDrive\\Escritorio\\pruebaparcial\\pruebaparcialapp\\pruebaparcialapp.csproj": {
+    "C:\\Users\\DAVID\\OneDrive\\Escritorio\\PRUEBAPARCIAL\\pruebaparcialapp\\pruebaparcialapp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\DAVID\\OneDrive\\Escritorio\\pruebaparcial\\pruebaparcialapp\\pruebaparcialapp.csproj",
+        "projectUniqueName": "C:\\Users\\DAVID\\OneDrive\\Escritorio\\PRUEBAPARCIAL\\pruebaparcialapp\\pruebaparcialapp.csproj",
         "projectName": "pruebaparcialapp",
-        "projectPath": "C:\\Users\\DAVID\\OneDrive\\Escritorio\\pruebaparcial\\pruebaparcialapp\\pruebaparcialapp.csproj",
+        "projectPath": "C:\\Users\\DAVID\\OneDrive\\Escritorio\\PRUEBAPARCIAL\\pruebaparcialapp\\pruebaparcialapp.csproj",
         "packagesPath": "C:\\Users\\DAVID\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\DAVID\\OneDrive\\Escritorio\\pruebaparcial\\pruebaparcialapp\\obj\\",
+        "outputPath": "C:\\Users\\DAVID\\OneDrive\\Escritorio\\PRUEBAPARCIAL\\pruebaparcialapp\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

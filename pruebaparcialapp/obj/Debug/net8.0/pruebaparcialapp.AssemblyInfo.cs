@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("pruebaparcialapp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+80fa22589db95ae034e49313f77ad08ca3951526")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fc21dabf4d4e930d66f02d5f2b76ffb1e3d562c4")]
 [assembly: System.Reflection.AssemblyProductAttribute("pruebaparcialapp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("pruebaparcialapp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
