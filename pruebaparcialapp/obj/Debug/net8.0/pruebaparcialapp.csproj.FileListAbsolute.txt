@@ -1,0 +1,15 @@
+C:\Users\DAVID\OneDrive\Escritorio\pruebaparcial\pruebaparcialapp\bin\Debug\net8.0\pruebaparcialapp.exe
+C:\Users\DAVID\OneDrive\Escritorio\pruebaparcial\pruebaparcialapp\bin\Debug\net8.0\pruebaparcialapp.deps.json
+C:\Users\DAVID\OneDrive\Escritorio\pruebaparcial\pruebaparcialapp\bin\Debug\net8.0\pruebaparcialapp.runtimeconfig.json
+C:\Users\DAVID\OneDrive\Escritorio\pruebaparcial\pruebaparcialapp\bin\Debug\net8.0\pruebaparcialapp.dll
+C:\Users\DAVID\OneDrive\Escritorio\pruebaparcial\pruebaparcialapp\bin\Debug\net8.0\pruebaparcialapp.pdb
+C:\Users\DAVID\OneDrive\Escritorio\pruebaparcial\pruebaparcialapp\obj\Debug\net8.0\pruebaparcialapp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DAVID\OneDrive\Escritorio\pruebaparcial\pruebaparcialapp\obj\Debug\net8.0\pruebaparcialapp.AssemblyInfoInputs.cache
+C:\Users\DAVID\OneDrive\Escritorio\pruebaparcial\pruebaparcialapp\obj\Debug\net8.0\pruebaparcialapp.AssemblyInfo.cs
+C:\Users\DAVID\OneDrive\Escritorio\pruebaparcial\pruebaparcialapp\obj\Debug\net8.0\pruebaparcialapp.csproj.CoreCompileInputs.cache
+C:\Users\DAVID\OneDrive\Escritorio\pruebaparcial\pruebaparcialapp\obj\Debug\net8.0\pruebaparcialapp.sourcelink.json
+C:\Users\DAVID\OneDrive\Escritorio\pruebaparcial\pruebaparcialapp\obj\Debug\net8.0\pruebaparcialapp.dll
+C:\Users\DAVID\OneDrive\Escritorio\pruebaparcial\pruebaparcialapp\obj\Debug\net8.0\refint\pruebaparcialapp.dll
+C:\Users\DAVID\OneDrive\Escritorio\pruebaparcial\pruebaparcialapp\obj\Debug\net8.0\pruebaparcialapp.pdb
+C:\Users\DAVID\OneDrive\Escritorio\pruebaparcial\pruebaparcialapp\obj\Debug\net8.0\pruebaparcialapp.genruntimeconfig.cache
+C:\Users\DAVID\OneDrive\Escritorio\pruebaparcial\pruebaparcialapp\obj\Debug\net8.0\ref\pruebaparcialapp.dll
